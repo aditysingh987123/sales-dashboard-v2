@@ -2,8 +2,8 @@ import { useState } from 'react'
 import { ShieldCheck } from 'lucide-react'
 
 export default function LoginPage({ onLogin }) {
-  const [mobile, setMobile] = useState('')
-  const [otp, setOtp] = useState('')
+  const [mobile, setMobile] = useState('1234567890')
+  const [otp, setOtp] = useState('1234')
   const [sent, setSent] = useState(false)
   const [error, setError] = useState('')
   const submit = (e) => {
